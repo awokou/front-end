@@ -1,0 +1,151 @@
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Status messages */
+.status {
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.loading {
+    background: #f0f0f0;
+    color: #555;
+}
+
+.error {
+    background: #ffe5e5;
+    color: #b00020;
+}
+
+.empty {
+    background: #f7f7f7;
+}
+
+/* Posts grid */
+.posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+/* Post card */
+.post-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Post content */
+.post-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    text-transform: uppercase; /* <-- Met tout le texte en majuscules */
+}
+
+.body {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Meta info */
+.meta {
+    font-size: 12px;
+    color: #777;
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+}
+
+/* Button */
+.btn-danger {
+    width: 100%;
+    padding: 8px;
+    background: #d32f2f;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: #b71c1c;
+}
+
+.actions {
+    display: flex;
+    /* active Flexbox */
+    gap: 8px;
+    /* espace entre les boutons */
+    justify-content: flex-start;
+    /* alignement à gauche, tu peux mettre center ou space-between */
+    margin-top: 12px;
+    /* petit espace au-dessus */
+}
+
+/* Eye button */
+/* Boutons flexibles */
+.btn-eye,
+.btn-danger {
+    flex: 1;
+    /* largeur égale */
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-eye:hover {
+    background: #125ea5;
+}
+
+/* Modal */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.btn-close {
+    margin-top: 16px;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #555;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
